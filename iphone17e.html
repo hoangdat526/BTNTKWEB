@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="vn">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IPhone 17e - ABC SMART</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="head">
+            <h1 class="ABCSMART"><a href="index.html" >ABC SMART</a></h1>
+            <div class="search-box">
+                <i class="fa fa-search"></i>
+                <input type="search" placeholder="Tìm kiếm...">
+            </div>
+            <button>Đăng nhập</button>
+            <form action="dathang.html">
+                <button id="cart-btn">
+                <i class="fa fa-shopping-cart"></i> Giỏ hàng
+                (<span id="cart-count">0</span>)
+                </button>
+            </form>
+            <div class="location-box">
+                <i class="fa fa-map-marker-alt"></i>
+                <select name="location">
+                    <option value="Hà Nội">Hà Nội</option>
+                    <option value="TP.HCM">TP.HCM</option>
+                </select>
+            </div>
+        </div>
+        <nav class="menu">
+            <a href="index.html">ĐIỆN THOẠI</a>
+            <a href="#">MÁY TÍNH BẢNG</a>
+            <a href="#">LAPTOP</a>
+            <a href="#">MÀN HÌNH/MÁY IN</a>
+            <a href="#">TAI NGHE</a>
+            <a href="#">ĐỒNG HỒ</a>
+            <a href="dmsp.html">DANH MỤC SP</a>
+        </nav>
+    </header>
+
+    <div class="breadcrumb">
+        <a href="index.html">← Quay lại trang chủ</a> / Điện thoại / Samsung Galaxy S25 5G
+    </div>
+
+    <div class="product-detail">
+
+        <div class="product-image-box">
+            <h3>Điện thoại IPhone 17e</h3>
+            <img src="https://cdn2.cellphones.com.vn/insecure/rs:fill:0:358/q:90/plain/https://cellphones.com.vn/media/catalog/product/i/p/iphone-17e-6_1.jpg" alt="Iphone 17e">
+        </div>
+
+        <div class="product-info">
+
+
+            <div class="price-box">
+                <span class="label">Giá bán:</span>
+                <span class="price" id="display-price">17.490.000</span>
+            </div>
+
+
+            <div class="option-box">
+                <hr class="divider">
+                <div class="option-title">PHIÊN BẢN</div>
+                <div class="option-group" id="storage-group">
+                    <button class="option-btn active" onclick="selectOption(this, 'storage')" data-price="17490000">256GB</button>
+                    <button class="option-btn" onclick="selectOption(this, 'storage')" data-price="23690000">512GB</button>
+                </div>
+                <hr class="divider" style="margin-top:16px">
+                <div class="option-title">MÀU SẮC</div>
+                <div class="option-group" id="color-group">
+                    <button class="option-btn active" onclick="selectColor(this)" data-color="silver">Trắng</button>
+                    <button class="option-btn" onclick="selectColor(this)" data-color="blue">Đen</button>
+                    <button class="option-btn" onclick="selectColor(this)" data-color="orange">Hồng</button>
+                </div>
+            </div>
+
+            <div class="action-box">
+                <button class="btn-cart">Thêm vào giỏ</button>
+                <button class="btn-buy">Mua ngay</button>
+            </div>
+        </div>
+    </div>
+    <div>
+        <div class="detail">
+                <p id="intro">iPhone 17e 512GB là lựa chọn cân bằng giữa hiệu năng cao cấp 
+                    và giá trị sử dụng lâu dài. Sở hữu chip A19 thế hệ mới, modem
+                    C1X cải tiến, camera 48 MP Fusion và dung lượng lưu trữ lớn
+                    ngay từ bản tiêu chuẩn, thiết bị này được thiết kế để hoạt
+                    động mượt mà trong nhiều năm tới.</p>
+                <h2>Hiệu năng A19 vượt trội kết hợp lưu trữ 512 GB rộng rãi</h2>
+                <p>Trung tâm sức mạnh của iPhone 17e là chip A19, cùng thế hệ vi 
+                    xử lý được trang bị trên dòng iPhone 17 cao cấp. Con chip này
+                    mang lại tốc độ xử lý nhanh, khả năng phản hồi tức thì và 
+                    hiệu suất đồ họa ấn tượng. Từ công việc đa nhiệm, chỉnh sửa
+                    ảnh, xem video độ phân giải cao đến chơi các tựa game AAA 
+                    đòi hỏi cấu hình mạnh, mọi thao tác đều diễn ra mượt mà và ổn định.<br><br>
+                    Đi kèm với A19 là modem C1X thế hệ mới, cho tốc độ kết nối 
+                    nhanh gấp đôi so với modem C1 trên iPhone 16e. Nhờ đó, trải
+                    nghiệm 5G trở nên ổn định hơn, giảm độ trễ khi phát trực 
+                    tuyến và tải nội dung dung lượng lớn.<br><br>
+                    Không chỉ mạnh mẽ về xử lý, chiếc iPhone này còn được 
+                    trang bị 512 GB bộ nhớ, mang lại không gian thoải mái 
+                    để lưu trữ ảnh độ phân giải cao, video 4K, ứng dụng nặng
+                    và game đồ họa cao. Đây là nền tảng quan trọng giúp thiết
+                    bị duy trì hiệu suất ổn định và đáp ứng nhu cầu sử dụng lâu dài.</p>
+                <h2>iOS, Apple Intelligence và giao diện Liquid Glass thế hệ mới</h2>
+                <p>iPhone 17e vận hành trên nền tảng iOS mới nhất, kết hợp cùng hệ thống Apple Intelligence giúp các tác vụ hàng ngày trở nên đơn giản và trực quan hơn.
+
+                <br><br>Tính năng Dịch Trực Tiếp hỗ trợ tự động dịch tin nhắn trong ứng dụng Tin Nhắn, hiển thị phụ đề theo thời gian thực trong FaceTime và đọc bản dịch thành tiếng trong ứng dụng Điện Thoại. Điều này mở ra khả năng giao tiếp đa ngôn ngữ thuận tiện hơn.
+
+                <br><br>Trí Thông Minh Thị Giác cho phép tìm kiếm, đặt câu hỏi hoặc thực hiện hành động trực tiếp với nội dung hiển thị trên màn hình. Trong khi đó, Genmoji giúp bạn tạo biểu tượng cảm xúc tùy chỉnh ngay trên bàn phím để phù hợp với từng ngữ cảnh trò chuyện.
+
+                <br><br>Thiết bị còn được trang bị Face ID, cho phép mở khóa máy, đăng nhập ứng dụng và thanh toán an toàn chỉ bằng một ánh nhìn. Công nghệ nhận diện khuôn mặt này giúp tăng cường bảo mật mà vẫn đảm bảo sự tiện lợi trong quá trình sử dụng.
+
+                <br><br>Đáng chú ý, iOS trên iPhone 17e còn được thiết kế theo phong cách Liquid Glass, mang lại hiệu ứng trong suốt và chiều sâu tinh tế cho giao diện. Các lớp hiển thị phản chiếu ánh sáng mượt mà, tạo cảm giác hiện đại và sống động hơn khi tương tác. Sự kết hợp giữa hiệu ứng thị giác mới và khả năng tối ưu phần cứng của chip A19 giúp trải nghiệm sử dụng vừa đẹp mắt vừa mượt mà.</p>
+                <h2>Camera 48 MP Fusion - Linh hoạt, sắc nét và chuẩn điện ảnh</h2>
+                <p>Hệ thống camera 48 MP Fusion trên iPhone 17e mang lại trải nghiệm chụp ảnh và quay video ở đẳng cấp cao hơn. Với cảm biến độ phân giải lớn, người dùng có thể ghi lại hình ảnh siêu chi tiết hoặc quay video 4K sắc nét chuẩn điện ảnh.
+
+<br>Tính năng Telephoto 2x cho phép phóng to chủ thể với chất lượng quang học, giữ nguyên độ sắc nét và chi tiết. Ngoài ra, người dùng còn có thể tiếp tục thu phóng lên đến 10x, mở rộng khả năng sáng tạo trong nhiều tình huống chụp khác nhau.
+
+<br>Khả năng chụp ảnh trong điều kiện thiếu sáng cũng được nâng cấp đáng kể. Ở môi trường ánh sáng yếu hoặc vào ban đêm, iPhone 17e vẫn có thể ghi lại hình ảnh sắc nét, màu sắc tự nhiên và độ chi tiết cao nhờ chế độ Ban Đêm được tối ưu.
+
+<br>Trong lĩnh vực quay phim, thiết bị hỗ trợ video 4K Dolby Vision ở tốc độ 60 fps, mang lại chất lượng hình ảnh sống động và chuyên nghiệp. Tính năng giảm tiếng gió tự động giúp âm thanh trong trẻo hơn khi quay ngoài trời. Người dùng cũng có thể điều chỉnh giọng nói trong video bằng công cụ Hòa Âm để tối ưu âm thanh theo ý muốn. Ngoài ra, tính năng tạm dừng và quay cho phép ghi lại nhiều phân cảnh liên tiếp trong một lần bấm máy, tạo sự linh hoạt khi sáng tạo nội dung.</p>
+            </div>
+
+    </div>
+    <footer>
+        <p><b>© Bản quyền thuộc về: </b></p>
+        <p><strong>Công ty TNHH ABC SMART</strong></p>
+        <div class="foot">
+            <p><b>Tổng đài hỗ trợ</b><br>Gọi mua: 1900 232 461 (8:00 - 21:30)<br>Khiếu nại: 1800.1063 (8:00 - 21:30)
+                <br>Bảo hành: 1900 232 465 (8:00 - 21:00)</p>
+            <p><b>Về công ty</b><br>Giới thiệu công ty<br>Tuyển dụng<br>Gửi góp ý, khiếu nại
+                <br>Tìm siêu thị (2948 shop)</p>
+            <p><b>Thông tin khác</b><br>Tích điểm Quà tặng VIP<br>Lịch sử mua hàng
+                <br>Đăng ký bán hàng CTV chiết khấu cao<br>Tìm hiểu về mua trả chậm</p>
+        </div>
+    </footer>
+    <script src="ip17.js">
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="vn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ABC SMART</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"> <!--Thư viện icon-->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/> <!--Thư viện chỉnh swiper slide-->
+    <script src="main.js" defer></script>
+</head>
+<body>
+    <header>
+        <div class="head">
+            <h1 class="ABCSMART">ABC SMART</h1>
+            <div class="search-box">
+                <i class="fa fa-search"></i>
+                <input type="search" placeholder="Tìm kiếm...">
+            </div>
+                <button>Đăng nhập</button>
+                <form action="dathang.html">
+                    <button class="cart-btn">
+                        <i class="fa fa-shopping-cart"></i>
+                        Giỏ hàng (<span id="cart-count">0</span>)
+                    </button>
+                </form>
+                <div class="location-box">
+                    <i class="fa fa-map-marker-alt"></i>
+                    <select name = "location">
+                        <option value="Hà Nội">Hà Nội</option>
+                        <option value="TP.HCM">TP.HCM</option>
+                    </select>
+            </div>
+        </div>
+        <nav class="menu">
+            <a href="#">ĐIỆN THOẠI</a>
+            <a href="#">MÁY TÍNH BẢNG</a>
+            <a href="#">LAPTOP</a>
+            <a href="#">TV/TỦ LẠNH</a>
+            <a href="#">TAI NGHE</a>
+            <a href="#">ĐỒNG HỒ</a>
+            <a href="dmsp.html">DANH MỤC SP</a>
+        </nav>
+    </header>
+    <div class="swiper mySwiper">
+    <div class="swiper-wrapper">
+        <div class="swiper-slide">
+            <img src="https://cdn.pico.vn/2026/04/08/177563220054443936721.jpg?format=webp&quality=100">
+        </div>
+        <div class="swiper-slide">
+            <img src="https://cdnv2.tgdd.vn/mwg-static/tgdd/Banner/ff/76/ff76686f5594bfad7bd185155f9b8e4d.png">
+        </div>
+        <div class="swiper-slide">
+            <img src="https://cdn.pico.vn/2026/04/07/177553694192957939951.jpg?format=webp&quality=100">
+        </div>
+    </div>
+    <div class="swiper-button-next"></div>
+    <div class="swiper-button-prev"></div>
+    <div class="swiper-pagination"></div>
+</div>
+    <h2>✨SẢN PHẨM DÀNH CHO BẠN✨</h2>
+    <section class="products">
+        <div class="product">
+            <a href="ssgs25.html">
+                <img src="https://cdn2.fptshop.com.vn/unsafe/384x0/filters:format(webp):quality(75)/galaxy_s25_mint_1_81ad52cf9f.png" alt="S25 5G">
+                <p>Samsung Galaxy S25 5G</p>
+                <p style="color: red">17.690.000đ <sup style="color: black"><del>30.000.000đ</del></sup></p>
+            </a>
+        </div>
+        <div class="product">
+            <a href="iphone17e.html">
+                <img src="https://cdn2.fptshop.com.vn/unsafe/384x0/filters:format(webp):quality(75)/iphone_17e_trang_1_f7c40f56af.png" alt="IPhone 17e">
+                <p>IPhone 17e</p>
+                <p style="color: red">17.490.000đ</p>
+            </a>
+        </div>
+        <div class="product">
+            <a href="iphone17promax.html">
+                <img src="https://cdn2.fptshop.com.vn/unsafe/384x0/filters:format(webp):quality(75)/iphone_17_pro_max_cosmic_orange_1_a940b68476.png" alt="Iphone 17 Pro Max">
+                <p>IPhone 17 Pro Max</p>
+                <p style="color: red">37.990.000đ <sup style="color: black"><del>42.000.000đ</del></sup></p>
+             </a>
+        </div>
+        <div class="product">
+            <a href="#">
+                <img src="https://cdn2.fptshop.com.vn/unsafe/384x0/filters:format(webp):quality(75)/xiaomi_17_ultra_trang_5_183f1bf4c0.png" alt="Xiamoi 17 Ultra">
+                <p>Xiaomi 17 Ultra</p>
+                <p style="color: red">23.000.000đ <sup style="color: black"><del>25.000.000đ</del></sup></p>
+            </a>
+        </div>
+        <div class="product">
+            <a href="#">
+                <img src="https://cdn2.fptshop.com.vn/unsafe/384x0/filters:format(webp):quality(75)/huawei_band_11_pro_den_2_be66375efb.png" alt="Đồng hồ Huawei 11 Pro">
+                <p>Đồng hồ Huawei 11 Pro</p>
+                <p style="color: red">5.600.000đ <sup style="color: black"><del>8.000.000đ</del></sup></p>
+            </a>
+        </div>
+        <div class="product">
+            <a href="#">
+                <img src="https://cdn2.fptshop.com.vn/unsafe/384x0/filters:format(webp):quality(75)/i_Pad_A16_Wi_Fi_Pink_PDP_Image_Position_1_VN_VI_b1b66384d2.jpg" alt="Ipad A16">
+                <p>IPad A16</p>
+                <p style="color: red">13.000.000đ <sup style="color: black"><del>15.000.000đ</del></sup></p>
+            </a>
+        </div>
+        <div class="product">
+            <a href="#">
+                <img src="https://cdn2.fptshop.com.vn/unsafe/384x0/filters:format(webp):quality(75)/tai_nghe_samsung_galaxy_buds_4_den_3_247c9a9411.png" alt="Tai nghe Samsung">
+                <p>Samsung Galaxy Bud 4</p>
+                <p style="color: red">6.000.000đ <sup style="color: black"><del>8.000.000đ</del></sup></p>
+            </a>
+        </div>
+        <div class="product">
+            <a href="#">
+                <img src="https://cdn2.fptshop.com.vn/unsafe/384x0/filters:format(webp):quality(75)/xiaomi_redmi_pad_8_wifi_den_1_b4160ab9e3.png" alt="Xiaomi Pad 8">
+                <p>Xiaomi Redmi Pad 8</p>
+                <p style="color: red">15.000.000đ <sup style="color: black"><del>18.000.000đ</del></sup></p>
+            </a>
+        </div>
+        <div class="product">
+            <a href="#">
+                <img src="https://cdn2.fptshop.com.vn/unsafe/384x0/filters:format(webp):quality(75)/2023_9_15_638303935769505085_iphone-15-xanh-1.jpg" alt="Iphone 15">
+                <p >Iphone 15</p>
+                <p style="color: red">19.000.000đ <sup style="color: black"><del>25.000.000đ</del></sup></p>
+            </a>
+        </div>
+        <div class="product">
+            <a href="#">
+                <img src="https://cdn2.cellphones.com.vn/insecure/rs:fill:0:358/q:90/plain/https://cellphones.com.vn/media/catalog/product/t/e/text_ng_n_2__9_14.png" alt="Macbook Air M4">
+                <p>Macbook Air M4</p>
+                <p style="color: red">38.000.000đ <sup style="color: black"><del>46.500.000đ</del></sup></p>
+            </a>
+        </div>
+        <div class="product">
+            <a href="#">
+                <img src="https://cdn2.fptshop.com.vn/unsafe/384x0/filters:format(webp):quality(75)/xiaomi_redmi_note_15_den_521c7768df.png" alt="Redmi Note 15">
+                <p>Xiaomi Redmi Note 15</p>
+                <p style="color: red">8.000.000đ</p>
+            </a>
+        </div>
+        <div class="product">
+            <a href="#">
+                <img src="https://cdn2.fptshop.com.vn/unsafe/384x0/filters:format(webp):quality(75)/2022_12_6_638059230891032843_iphone-12-do-1.jpg" alt="IPhone 12">
+                <p>IPhone 12</p>
+                <p style="color: red">12.000.000đ <sup style="color: black"><del>16.000.000đ</del></sup></p>
+            </a>
+        </div>
+    </section>
+    <h2>🔥KHUYẾN MÃI HOT🔥</h2>
+    <section class="Khuyenmai">
+        <img src="https://cdnv2.tgdd.vn/mwg-static/dmx/Banner/e9/10/e9104e475122ef15e6e398c2e446c062.png" alt="KM 1">
+        <img src="https://cdnv2.tgdd.vn/mwg-static/dmx/Banner/ca/67/ca67a07e8ace612a5af2f078d66d3015.png" alt="KM 2">
+        <img src="https://cdnv2.tgdd.vn/mwg-static/dmx/Banner/05/52/05523b72c2d4ea07d69e3b2376e23988.png" alt="KM 3">
+        <img src="https://cdnv2.tgdd.vn/mwg-static/dmx/Banner/d4/7a/d47a0b347e4a0d522eddef9420f516bf.png" alt="KM 4">
+    </section>
+    <footer>
+        <p><b>© Bản quyền thuộc về: </b></p>
+        <p><strong>Công ty TNHH ABC SMART</strong></p>
+        <div class="foot">
+            <p><b>Tổng đài hỗ trợ</b><br>Gọi mua: 1900 232 461 (8:00 - 21:30)<br>Khiếu nại: 1800.1063 (8:00 - 21:30)
+            <br>Bảo hành: 1900 232 465 (8:00 - 21:00)</p>
+            <p><b>Về công ty</b><br>Giới thiệu công ty<br>Tuyển dụng<br>Gửi góp ý, khiếu nại
+            <br>Tìm siêu thị (2948 shop)</p>
+            <p><b>Thông tin khác</b><br>Tích điểm Quà tặng VIP<br>Lịch sử mua hàng
+            <br>Đăng ký bán hàng CTV chiết khấu cao<br>Tìm hiểu về mua trả chậm</p>
+        </div>
+    </footer>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script>
+const swiper = new Swiper(".mySwiper", {
+    loop: true,
+    autoplay: {
+        delay: 2000,
+    },
+    pagination: {
+        el: ".swiper-pagination",
+    },
+});
+</script>
+</body>
+</html>

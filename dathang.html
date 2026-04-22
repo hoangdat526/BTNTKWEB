@@ -1,0 +1,175 @@
+<!--TRỊNH LINH - GIỎ HÀNG ĐẶT HÀNG-->
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ABC SMART - Thanh toán</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+    <header>
+        <div class="head">
+            <h1 class="ABCSMART"><a href="index.html">ABC SMART</a></h1>
+            <div class="search-box">
+                <i class="fa fa-search"></i>
+                <input type="search" placeholder="Tìm kiếm...">
+            </div>
+            <button>Đăng nhập</button>
+            <form action="dathang.html">
+                <button class="cart-btn">
+                    <i class="fa fa-shopping-cart"></i>
+                    Giỏ hàng
+                </button>
+            </form>
+            <div class="location-box">
+                <i class="fa fa-map-marker-alt"></i>
+                <select name = "location">
+                    <option value="Hà Nội">Hà Nội</option>
+                    <option value="TP.HCM">TP.HCM</option>
+                </select>
+            </div>
+        </div>
+        <nav class="menu">
+            <a href="#">ĐIỆN THOẠI</a>
+            <a href="#">MÁY TÍNH BẢNG</a>
+            <a href="#">LAPTOP</a>
+            <a href="#">TV/TỦ LẠNH</a>
+            <a href="#">TAI NGHE</a>
+            <a href="#">ĐỒNG HỒ</a>
+            <a href="dmsp.html">DANH MỤC SP</a>
+        </nav>
+    </header>
+    
+    <div class="checkout-container">
+
+    <div class="checkout-header">
+        Hoàn tất đơn hàng
+    </div>
+    <div class="product-section" id="cart-list">
+        <!-- JS sẽ render sản phẩm vào đây -->
+    </div>
+</div>
+    <div class="coupon-box">
+    <div class="summary">
+        <div class="summary-row total">
+            <span>Tổng tiền:</span>
+            <span id="total-price">0đ</span>
+        </div>
+    </div>
+
+    <div class="payment-section">
+        <div class="payment-title">Hình thức thanh toán</div>
+        
+        <div class="payment-option">
+            <input type="radio" name="payment" id="momo" checked>
+            <label for="momo">
+                <i class="fas fa-wallet"></i>
+                VNPay
+            </label>
+        </div>
+        
+        <div class="payment-option">
+            <input type="radio" name="payment" id="bank">
+            <label for="bank">
+                <i class="fas fa-university"></i>
+                Chuyển khoản ngân hàng
+            </label>
+        </div>
+        
+        <div class="payment-option">
+            <input type="radio" name="payment" id="cod">
+            <label for="cod">
+                <i class="fas fa-hand-holding-usd"></i>
+                Thanh toán tiền mặt khi nhận hàng
+            </label>
+        </div>
+    </div>
+
+    <button class="order-btn" onclick="openModal()">ĐẶT HÀNG</button>
+
+    </div>
+
+    <div class="modal-overlay" id="shippingModal">
+        <div class="modal">
+    
+    <div class="modal-header">
+        <h2>Thông tin giao hàng</h2>
+        <button class="modal-close" onclick="closeModal()">x</button>
+    </div>
+
+    <div class="modal-body">
+
+    <div class="notice-error" id="errorNotice">
+        <i class="fas fa-exclamation-circle"></i>
+        Vui lòng nhập đầy đủ thông tin để tiếp tục bước tiếp theo
+    </div>
+
+    <div class="section-title">Thông tin người đặt</div>
+
+    <div class="gender-group">
+        <label><input type="radio" name="gender" value="anh"> Anh</label>
+        <label><input type="radio" name="gender" value="chi"> Chị</label>
+    </div>
+
+    <input class="modal-input" type="text" id="fullName" placeholder="Họ và Tên">
+    <input class="modal-input" type="tel" id="phone" placeholder="Số điện thoại">
+    <input class="modal-input" type="text" id="Địa chỉ" placeholder="Địa chỉ">
+
+    <hr class="divider">
+
+    <div class="section-title">Chọn hình thức giao hàng</div>
+
+    <div class="delivery-toggle">
+
+    <div class="delivery-tab active" onclick="selectTab(this)">
+        <i class="fas fa-truck"></i> Giao tận nơi
+    </div>
+
+    <div class="delivery-tab" onclick="selectTab(this)">
+        <i class="fas fa-store"></i> Nhận tại siêu thị
+    </div>
+    </div>
+
+    <button class="confirm-btn" onclick="confirmOrder()">Xác Nhận</button>
+
+    </div>
+    </div>
+
+    <script>
+        function selectTab(el) {
+            document.querySelectorAll('.delivery-tab').forEach(t => t.classList.remove('active'));
+            el.classList.add('active');
+        }
+
+        function confirmOrder() {
+            const name = document.getElementById('fullName').value.trim();
+            const phone = document.getElementById('phone').value.trim();
+            const notice = document.getElementById('errorNotice');
+
+            if (!name || !phone) {
+                notice.style.display = 'flex';
+                return;
+            }
+
+            notice.style.display = 'none';
+            alert('Đặt hàng thành công');
+            //Chuyển về trang chủ
+            window.location.href = "index.html";
+            clearCart();
+            closeModal();
+        }
+
+        ['fullName', 'phone'].forEach(id => {
+            document.getElementById(id).addEventListener('input', () => {
+                document.getElementById('errorNotice').style.display = 'none';
+            });
+        });
+    </script>
+    </div>
+    <script src="dathang-ttgh.js"></script>
+
+</body>
+</html>
